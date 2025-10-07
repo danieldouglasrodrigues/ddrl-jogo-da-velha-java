@@ -74,4 +74,3 @@ public class Board {
         return l >= 0 && l < TAM && c >= 0 && c < TAM;
     }
 }
-

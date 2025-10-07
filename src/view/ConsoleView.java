@@ -17,15 +17,15 @@ public class ConsoleView {
     public void exibirTabuleiro(Board board){
         System.out.println("\n" + "    0   1   2");
         for (int l = 0; l < board.TAM; l++) {
-            System.out.println(" " + l + " ");
+            System.out.print(" " + l + " ");
             for (int c = 0; c < board.TAM; c++) {
                 Symbol s = board.getAt(l,c);
                 char ch = s.toChar();
-                System.out.println(" " + ch + " ");
-                if (c < board.TAM -1) System.out.println("|");
+                System.out.print(" " + ch + " ");
+                if (c < board.TAM -1) System.out.print("|");
             }
                 System.out.println();
-                if (l < board.TAM -1) System.out.println("---+---+---");
+                if (l < board.TAM -1) System.out.println("   ---+---+---");
 
         }
         System.out.println();

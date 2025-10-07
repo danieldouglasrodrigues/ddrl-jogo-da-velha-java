@@ -14,6 +14,7 @@ public class MatchController {
         view.exibirMensagem("=== Jogo da Velha no Javão ===");
 
         while (true) {
+
             int opcao = menuPrincipal();
             if (opcao == 0) {
                 view.exibirMensagem("Finalizando o programa...");

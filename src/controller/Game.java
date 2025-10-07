@@ -36,6 +36,16 @@ public class Game {
             view.exibirMensagem("Vez de: " + atual.getNome() +"["+atual.getSymbol()+"] \n" );
             Move m = atual.escolherJogada(board);
             boolean ok = board.marcar(m, atual.getSymbol());
+            if (!ok){
+                view.exibirMensagem("Jogada invalida! Tente novamente. \n");
+                continue;
+            }
+            GameResult r = board.verificarResultado();
+            if (r != GameResult.EM_ANDAMENTO){
+                view.exibirTabuleiro(board);
+                return r;
+            }
+            atual = (atual == p1) ? p2 : p1;
         }
 
     }
