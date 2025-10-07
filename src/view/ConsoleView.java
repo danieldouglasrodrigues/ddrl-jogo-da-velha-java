@@ -45,7 +45,8 @@ public class ConsoleView {
 
     public int lerInteiro(String mensagem){
         System.out.println(mensagem);
-        return scanner.nextInt();
+        String s = scanner.nextLine();
+        return Integer.parseInt(s.trim());
 
     }
 }
